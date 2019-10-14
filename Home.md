@@ -4,4 +4,8 @@ Welcome to the noresm2cmor wiki!
 ## Tasks 
 * add code that dump experiment specs to json file 
 
+## Versions of cmorized data
+
+![Version chart](https://raw.githubusercontent.com/NorwegianClimateCentre/noresm2cmor/master/namelists/CMIP6_NorESM2-LM/versions/versions.svg)
+
  
