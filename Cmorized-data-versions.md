@@ -26,6 +26,13 @@
  - [Issue #59: add daily fields for PAMIPs](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/59)
  - [Issue #28: CMOR-ization of first two PAMIP experiments](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/28)
 
+## v20191018
+* different ensemble members are the same (all as member 1)
+* v20191009 of pdSST-futArcSIC and pdSST-pdSIC are affected
+* fixed the bug in the script to set the ensemble members of the experiments
+* v20191018 is released as an fix of the v20191009
+* Refer [Issue #78 zg500 (AERday): different members have identical values ](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/78)
+
 ## v20191022
 * fix missing values in some omon bgc fields
 * add intpp for omon bgc
