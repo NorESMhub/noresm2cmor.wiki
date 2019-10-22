@@ -1,0 +1,35 @@
+![Version chart](https://raw.githubusercontent.com/NorwegianClimateCentre/noresm2cmor/master/namelists/CMIP6_NorESM2-LM/versions/versions.svg)
+
+## v20190815
+* The first major data version
+## v20190909
+* There is a bug in the code (some code are duplicated), so that time slices were missing every second month.
+* Fields in Table Emon are affected
+* Wrong fields are retracted and removed from ESGF
+* v20190909 version only includes fixed Emon table fields
+* refer to [Issue #15: duplicated code snippet](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/15)
+
+## v20190917
+* time bounds in history files of clm are wrong, so that the first month of 1850-01 are missing
+* Fields in Table Lmon, Limoncellos are affected
+* Wrong fields are retracted and removed, fixed in v20190917 version
+* v20190917 version only includes fixed Emon table fields
+* refer to [Issue #18: bi-monthly output of 'loadxxx' variables](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/18)
+
+## v20190920
+* The second major data version
+* Include merged fields of v20190815, v20190909 and v20190917
+ 
+## v20191009
+* Add daily fields (zg500_AERday and ta850_Eday) for PAMIP experiments
+* Refer:
+ - [Issue #59: add daily fields for PAMIPs](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/59)
+ - [Issue #28: CMOR-ization of first two PAMIP experiments](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/28)
+
+## v20191022
+* fix missing values in some omon bgc fields
+* add intpp for omon bgc
+* refer [Issue #33: omip1/omip2 experiments](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/33)
+
+## future
+* reserved for future major data version
