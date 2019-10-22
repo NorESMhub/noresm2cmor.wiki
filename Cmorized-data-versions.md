@@ -29,6 +29,7 @@
 ## v20191022
 * fix missing values in some omon bgc fields
 * add intpp for omon bgc
+* updated omip1/omip2 experiments
 * refer [Issue #33: omip1/omip2 experiments](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/33)
 
 ## future
