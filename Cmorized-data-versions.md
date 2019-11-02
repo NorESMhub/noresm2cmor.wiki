@@ -11,9 +11,9 @@
 
 ## v20190917
 * time bounds in history files of clm are wrong, so that the first month of 1850-01 are missing
-* Fields in Table Lmon, Limoncellos are affected
+* Fields in Table Lmon, Limon are affected
 * Wrong fields are retracted and removed, fixed in v20190917 version
-* v20190917 version only includes fixed Emon table fields
+* v20190917 version only includes fixed Lmon LImon table fields
 * refer to [Issue #18: bi-monthly output of 'loadxxx' variables](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/18)
 
 ## v20190920
