@@ -39,5 +39,13 @@
 * updated omip1/omip2 experiments
 * refer [Issue #33: omip1/omip2 experiments](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/33)
 
+## v20191108
+* correct fields in 'fx' table
+* refer [Issue #162: Possible bug in cmorized fx variable sftlf](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/162)
+
+## v20200206
+* fix wrong missing values in CFmon tables
+* refer [Issue #172: cltisccp _FillValue error](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/172)
+
 ## future
 * reserved for future major data version
