@@ -47,5 +47,5 @@
 * fix wrong missing values in CFmon tables
 * refer [Issue #172: cltisccp _FillValue error](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/172)
 
-## future
-* reserved for future major data version
+## v20200218
+* [Issue #109: add 6hr/6hrPlev/6hrPlevPt high-frequencies output](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/109)
