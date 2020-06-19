@@ -1,4 +1,4 @@
-![Version chart](https://raw.githubusercontent.com/NorwegianClimateCentre/noresm2cmor/master/namelists/CMIP6_NorESM2-LM/versions/versions.svg)
+![Version chart](https://raw.githubusercontent.com/NorESMhub/noresm2cmor/master/namelists/CMIP6_NorESM2-LM/versions/versions.svg)
 
 ## v20190815
 * The first major data version
@@ -7,14 +7,14 @@
 * Fields in Table Emon are affected
 * Wrong fields are retracted and removed from ESGF
 * v20190909 version only includes fixed Emon table fields
-* refer to [Issue #15: duplicated code snippet](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/15)
+* refer to [Issue #15: duplicated code snippet](https://github.com/NorESMhub/noresm2cmor/issues/15)
 
 ## v20190917
 * time bounds in history files of clm are wrong, so that the first month of 1850-01 are missing
 * Fields in Table Lmon, Limon are affected
 * Wrong fields are retracted and removed, fixed in v20190917 version
 * v20190917 version only includes fixed Lmon LImon table fields
-* refer to [Issue #18: bi-monthly output of 'loadxxx' variables](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/18)
+* refer to [Issue #18: bi-monthly output of 'loadxxx' variables](https://github.com/NorESMhub/noresm2cmor/issues/18)
 
 ## v20190920
 * The second major data version
@@ -23,29 +23,29 @@
 ## v20191009
 * Add daily fields (zg500_AERday and ta850_Eday) for PAMIP experiments
 * Refer:
- - [Issue #59: add daily fields for PAMIPs](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/59)
- - [Issue #28: CMOR-ization of first two PAMIP experiments](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/28)
+ - [Issue #59: add daily fields for PAMIPs](https://github.com/NorESMhub/noresm2cmor/issues/59)
+ - [Issue #28: CMOR-ization of first two PAMIP experiments](https://github.com/NorESMhub/noresm2cmor/issues/28)
 
 ## v20191018
 * different ensemble members are the same (all as member 1)
 * v20191009 of pdSST-futArcSIC and pdSST-pdSIC are affected
 * fixed the bug in the script to set the ensemble members of the experiments
 * v20191018 is released as an fix of the v20191009
-* Refer [Issue #78 zg500 (AERday): different members have identical values ](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/78)
+* Refer [Issue #78 zg500 (AERday): different members have identical values ](https://github.com/NorESMhub/noresm2cmor/issues/78)
 
 ## v20191022
 * fix missing values in some omon bgc fields
 * add intpp for omon bgc
 * updated omip1/omip2 experiments
-* refer [Issue #33: omip1/omip2 experiments](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/33)
+* refer [Issue #33: omip1/omip2 experiments](https://github.com/NorESMhub/noresm2cmor/issues/33)
 
 ## v20191108
 * correct fields in 'fx' table
-* refer [Issue #162: Possible bug in cmorized fx variable sftlf](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/162)
+* refer [Issue #162: Possible bug in cmorized fx variable sftlf](https://github.com/NorESMhub/noresm2cmor/issues/162)
 
 ## v20200206
 * fix wrong missing values in CFmon tables
-* refer [Issue #172: cltisccp _FillValue error](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/172)
+* refer [Issue #172: cltisccp _FillValue error](https://github.com/NorESMhub/noresm2cmor/issues/172)
 
 ## v20200218
-* [Issue #109: add 6hr/6hrPlev/6hrPlevPt high-frequencies output](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/109)
+* [Issue #109: add 6hr/6hrPlev/6hrPlevPt high-frequencies output](https://github.com/NorESMhub/noresm2cmor/issues/109)
