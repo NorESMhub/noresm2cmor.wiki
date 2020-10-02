@@ -1,4 +1,4 @@
-![Version chart](https://raw.githubusercontent.com/NorESMhub/noresm2cmor/master/namelists/CMIP6_NorESM2-LM/versions/versions.svg)
+![Version chart](https://raw.githubusercontent.com/NorESMhub/noresm2cmor/master/versions/versions.svg)
 
 ## v20190815
 * The first major data version
@@ -47,5 +47,17 @@
 * fix wrong missing values in CFmon tables
 * refer [Issue #172: cltisccp _FillValue error](https://github.com/NorESMhub/noresm2cmor/issues/172)
 
+## v20200217
+* only used for NorESM2-LM piControl 
+* refer [Issue #172: cltisccp _FillValue error](https://github.com/NorESMhub/noresm2cmor/issues/177)
+
 ## v20200218
 * [Issue #109: add 6hr/6hrPlev/6hrPlevPt high-frequencies output](https://github.com/NorESMhub/noresm2cmor/issues/109)
+
+## v20200702
+* Add support to cmorize pre-processed LUMIP experiments
+* Issues [#186](https://github.com/NorESMhub/noresm2cmor/issues/186); [#216](https://github.com/NorESMhub/noresm2cmor/pull/216)
+
+## v20201001
+* redo cmorization for issues [#205](https://github.com/NorESMhub/noresm2cmor/issues/205), [#235](https://github.com/NorESMhub/noresm2cmor/issues/205)
+* extend piClim-* experiment 2015-2100, issues [#217](https://github.com/NorESMhub/noresm2cmor/issues/217) to [#228](https://github.com/NorESMhub/noresm2cmor/issues/228)
