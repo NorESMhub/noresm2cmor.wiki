@@ -266,7 +266,7 @@ This is useful when the jobs can runs continuously without program crash or NIRD
 NOTE: Be cautious not to submit jobs that is alreay finished or are running.
 
 ## 5.2 - Queuing of jobs
-I set the maximumn running noresm2cmor jobs as 8 to avoid overload of the system and crashes. Therefore, when the job is submitted by `cmor.sh` (or `cmorWrapper.sh`), it will check if there are already more than 8 running jobs, if so it will not start immediately. Just wait as long it has the `cmor.sh` job running.
+I set the maximumn running noresm2cmor jobs as 8 to avoid overload of the system and crashes. Therefore, when the job is submitted by `cmor.sh`, it will check if there are already more than 8 running jobs, if so it will not start immediately. Just wait as long it has the `cmor.sh` job running.
 
 ---
 
