@@ -7,7 +7,7 @@
 ```bash
 # assume the noresm2cmor3 will install under your home folder
 cd ~
-git clone https://github.com/NorwegianClimateCentre/noresm2cmor
+git clone https://github.com/NorESMhub/noresm2cmor
 ```
 
 ### 0.2 - Build
