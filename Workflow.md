@@ -1,7 +1,7 @@
 # Workflow to do the CMORIZATION
 
 ## 0 - Preparation
-(Note: I have downloaded and installed/build noresm2cmor at `NIRD: /projects/NS9560K/cmor/noresm2cmor`, so if you don't plan to install your own copy, you can skip the step 0.1 and 0.2 and go directly to step 0.3)
+(Note: I have downloaded and installed/build noresm2cmor at `NIRD: /projects/NS9560K/cmor/noresm2cmor`, so if you don't plan to install your own copy, you can skip the step 0.1 and 0.2.)
 
 ### 0.1 - Download
 ```bash
@@ -20,25 +20,6 @@ make -f Makefile_cmor3mpi.nird_intel
 ```
 
 Then the executables `noresm2cmor3` and `noresm2cmor3_mpi` are find under `noresm2cmor/bin`
-
-### 0.3 - Set up the enviroment varialbe
-Set the path where noresm2cmor is installed. Paste following statements to your `~/.bashrc`
-
-```bash
-export CMOR_ROOT=/projects/NS9560K/cmor/noresm2cmor
-```
-
-or set the following if your installed your own copy at your home folder
-
-```bash
-export CMOR_ROOT=~/noresm2cmor
-```
-
-Then apply the setting by executing:
-
-```bash
-source ~/.bashrc
-```
 
 ## 1 - Create and submit cmorization job
 Assume you are processing experiment **piClim-histall** of **NorESM2-LM** with cmor data version **v20191108b**. Therefore, I use here three SHELL variables to represent for these parameters:
