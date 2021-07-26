@@ -61,3 +61,18 @@
 ## v20201001
 * redo cmorization for issues [#205](https://github.com/NorESMhub/noresm2cmor/issues/205), [#235](https://github.com/NorESMhub/noresm2cmor/issues/205)
 * extend piClim-* experiment 2015-2100, issues [#217](https://github.com/NorESMhub/noresm2cmor/issues/217) to [#228](https://github.com/NorESMhub/noresm2cmor/issues/228)
+
+## v2021118
+* some piClim-*, abrupt-4xCO2 and piControl experiments are retracted and republished as a single data version
+
+## v20210203
+* Cmorized with additional iLAMB variables (#262), AERday zg500 (#263) and corrected fNup (#251).
+
+## v20210218
+* cmorize and publish new experiments with merged updates
+
+## v20210319
+* fix issues #270, #271, #272 and #273 
+
+## v20210521
+* fix issues #280
