@@ -66,13 +66,13 @@
 * some piClim-*, abrupt-4xCO2 and piControl experiments are retracted and republished as a single data version
 
 ## v20210203
-* Cmorized with additional iLAMB variables ([#262](https://github.com/NorESMhub/noresm2cmor/issues/262), AERday zg500 ([#263](https://github.com/NorESMhub/noresm2cmor/issues/263) and corrected fNup ([#251](https://github.com/NorESMhub/noresm2cmor/issues/251).
+* Cmorized with additional iLAMB variables [#262](https://github.com/NorESMhub/noresm2cmor/issues/262), AERday zg500 [#263](https://github.com/NorESMhub/noresm2cmor/issues/263) and corrected fNup [#251](https://github.com/NorESMhub/noresm2cmor/issues/251).
 
 ## v20210218
 * cmorize and publish new experiments with merged updates
 
 ## v20210319
-* fix issues [https://github.com/NorESMhub/noresm2cmor/issues/270](https://github.com/NorESMhub/noresm2cmor/issues/270), [#271](https://github.com/NorESMhub/noresm2cmor/issues/271), [#272](https://github.com/NorESMhub/noresm2cmor/issues/272) and [#273](https://github.com/NorESMhub/noresm2cmor/issues/273) 
+* fix issues [#270](https://github.com/NorESMhub/noresm2cmor/issues/270), [#271](https://github.com/NorESMhub/noresm2cmor/issues/271), [#272](https://github.com/NorESMhub/noresm2cmor/issues/272) and [#273](https://github.com/NorESMhub/noresm2cmor/issues/273) 
 
 ## v20210521
 * fix issues [#280](https://github.com/NorESMhub/noresm2cmor/issues/280)
