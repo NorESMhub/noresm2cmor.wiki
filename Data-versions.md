@@ -72,7 +72,7 @@
 * cmorize and publish new experiments with merged updates
 
 ## v20210319
-* fix issues [#270[(https://github.com/NorESMhub/noresm2cmor/issues/270), [#271](https://github.com/NorESMhub/noresm2cmor/issues/271), [#272](https://github.com/NorESMhub/noresm2cmor/issues/272) and [#273](https://github.com/NorESMhub/noresm2cmor/issues/273) 
+* fix issues [https://github.com/NorESMhub/noresm2cmor/issues/270](https://github.com/NorESMhub/noresm2cmor/issues/270), [#271](https://github.com/NorESMhub/noresm2cmor/issues/271), [#272](https://github.com/NorESMhub/noresm2cmor/issues/272) and [#273](https://github.com/NorESMhub/noresm2cmor/issues/273) 
 
 ## v20210521
 * fix issues [#280](https://github.com/NorESMhub/noresm2cmor/issues/280)
