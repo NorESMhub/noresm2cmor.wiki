@@ -46,7 +46,7 @@ Then one should create mannually a namelist file for the each CASENAME (note, on
 
 This file contains the information on the `casename`, the folder path where the cmorized data been store `osubdir`, the `experiment_id`, `activity_id`, `realisation`, etc
 
-As an exmaple here, for `expid=piClim-histall` of `NorESM2-LM`, the basic information is found at its corresponding GitHub Issues, here [Issue 86 for realisation 1](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/86), and [Issue 90 for realisation 2](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/90)
+As an exmaple here, for `expid=piClim-histall` of `NorESM2-LM`, the basic information is found at its corresponding GitHub Issues, here [Issue 86 for realisation 1](https://github.com/NorESMhub/noresm2cmor/issues/86), and [Issue 90 for realisation 2](https://github.com/NorESMhub/noresm2cmor/issues/90)
 
 Three namelist files are therefore created under `${CMOR_ROOT}/namelists/CMIP6_${model}/${expid}/template`:
 
@@ -182,7 +182,7 @@ If there are errors identified above, then go to Step 4 to resubmit the job
 
 ## 3 - Update Github issue to publish the data
 
-* Post on the corresponding issue [Issue 86 for realisation 1](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/86), and [Issue 90 for realisation 2](https://github.com/NorwegianClimateCentre/noresm2cmor/issues/90) on the cmorized data, and request to publish
+* Post on the corresponding issue [Issue 86 for realisation 1](https://github.com/NorESMhub/noresm2cmor/issues/86), and [Issue 90 for realisation 2](https://github.com/NorESMhub/noresm2cmor/issues/90) on the cmorized data, and request to publish
 * Change the **Label** from _CMORize_ to _ESGF publish_
 * If the issues is of status **closed**, reopen the issue
 Once the ESGF publish is finished, the Issue will be closed again.
@@ -276,4 +276,4 @@ $ tree -I 'exp_[0-9]*.nml'
 ```
 A simple flowchart of the workflow:
 
-![workflow](https://github.com/NorwegianClimateCentre/noresm2cmor/blob/master/workflow/workflow.svg)
+![workflow](https://github.com/NorESMhub/noresm2cmor/blob/master/workflow/workflow.svg)
