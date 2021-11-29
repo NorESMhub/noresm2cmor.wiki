@@ -62,7 +62,7 @@
 * redo cmorization for issues [#205](https://github.com/NorESMhub/noresm2cmor/issues/205), [#235](https://github.com/NorESMhub/noresm2cmor/issues/205)
 * extend piClim-* experiment 2015-2100, issues [#217](https://github.com/NorESMhub/noresm2cmor/issues/217) to [#228](https://github.com/NorESMhub/noresm2cmor/issues/228)
 
-## v2021118
+## v20211108
 * some piClim-*, abrupt-4xCO2 and piControl experiments are retracted and republished as a single data version
 
 ## v20210203
@@ -76,3 +76,12 @@
 
 ## v20210521
 * fix issues [#280](https://github.com/NorESMhub/noresm2cmor/issues/280)
+
+## v20210811
+* fix issues [#281](https://github.com/NorESMhub/noresm2cmor/issues/281), [#282](https://github.com/NorESMhub/noresm2cmor/issues/282) and [#299](https://github.com/NorESMhub/noresm2cmor/issues/299)
+
+## v20210818
+* fix issues [#286](https://github.com/NorESMhub/noresm2cmor/issues/286)
+
+## v20210908
+* add snowmxrat for Esmon and 6hrPlevPt, issue [#79](https://github.com/NorESMhub/noresm2cmor/issues/79), [#109](https://github.com/NorESMhub/noresm2cmor/issues/109), [#307](https://github.com/NorESMhub/noresm2cmor/issues/307)
